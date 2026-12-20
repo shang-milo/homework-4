@@ -1,0 +1,3 @@
+D:/stm32_newproject/can_button_tx/Core/Src/stm32f1xx_hal_msp.c:62:6:HAL_MspInit	24	static
+D:/stm32_newproject/can_button_tx/Core/Src/stm32f1xx_hal_msp.c:89:6:HAL_CAN_MspInit	40	static
+D:/stm32_newproject/can_button_tx/Core/Src/stm32f1xx_hal_msp.c:132:6:HAL_CAN_MspDeInit	16	static

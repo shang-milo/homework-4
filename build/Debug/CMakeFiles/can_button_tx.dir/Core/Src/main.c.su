@@ -1,0 +1,7 @@
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:63:6:CAN_Init	16	static
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:68:9:CAN_Send_Config	56	static
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:88:5:main	8	static
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:168:6:SystemClock_Config	72	static
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:205:13:MX_CAN_Init	8	static
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:242:13:MX_GPIO_Init	32	static
+D:/stm32_newproject/can_button_tx/Core/Src/main.c:272:6:Error_Handler	4	static,ignoring_inline_asm
