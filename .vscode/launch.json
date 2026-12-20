@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32F103C8: ST-Link Debug",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "deviceName": "STM32F103C8t6",
+            "deviceCore": "Cortex-M3",
+            "gdb": "C:/Users/milo/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/arm-none-eabi-gdb.exe",
+            "serverExe": "ST-LINK_gdbserver.exe",
+            "serverCwd": "C:/Users/milo/AppData/Local/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "serverCubeProgPath": "C:/Users/milo/AppData/Local/stm32cube/bundles/programmer/2.24.0+st.1/bin",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/can_button_rx.elf",
+                    "symbolFileName": "${workspaceFolder}/build/Debug/can_button_rx.elf"
+                }
+            ]
+        }
+    ]
+}
